@@ -1,0 +1,8 @@
+gl3eshop/node_modules
+gL3eshop_backend/node_modules
+
+gl3eshop/build
+gl3eshop/dist
+
+gL3eshop_backend/.env
+gl3eshop/.env
